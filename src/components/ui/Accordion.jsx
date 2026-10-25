@@ -3,15 +3,25 @@ import { Plus, Minus } from "lucide-react";
 import Card from "./Card.jsx";
 
 function Accordion({ question, answer }) {
+  const [isOpen, setIsOpen] = useState(false);
+
+  function handleOpenState() {
+    setIsOpen(!isOpen);
+  }
+
   return (
     <Card styles="px-8 py-6">
-      <details name="faqs">
+      <details name="faqs" onClick={handleOpenState}>
         <summary className=" list-none [&::-webkit-details-marker]:hidden cursor-pointer flex items-center gap-5">
           <span className="text-[18px] font-medium font-roboto-flex text-orange-95">
             {question}
           </span>
-          <div className="flex items-center p-1 bg-neutral-12 border-1 border-neutral-20 rounded-pill">
-            <Plus className="text-orange-80" />
+          <div className="flex items-center p-1 bg-neutral-12 border border-neutral-20 rounded-pill">
+            {isOpen ? (
+              <Minus className="text-orange-80" />
+            ) : (
+              <Plus className="text-orange-80" />
+            )}
           </div>
         </summary>
 

@@ -31,8 +31,8 @@ function Work({ title, category, time, text, icon, productImage }) {
       <img src={productImage} alt={`${title} product snapshot`} />
 
       <Card styles="gap-5">
-        <div className="uppercase flex items-center gap-[var(--gap-connected)] w-full">
-          <span className="p-3 bg-neutral-12 border border-1 border-neutral-20 size-[52px] rounded-1">
+        <div className="uppercase flex items-center gap-(--gap-connected) w-full">
+          <span className="p-3 bg-neutral-12  border border-neutral-20 size-13 rounded-1">
             {icon}
           </span>
           <h3 className="text-[16px] font-roboto-flex font-medium text-orange-95">
@@ -40,7 +40,7 @@ function Work({ title, category, time, text, icon, productImage }) {
           </h3>
         </div>
 
-        <div className="flex flex-col gap-[var(--gap-connected)] w-full">
+        <div className="flex flex-col gap-(--gap-connected) w-full">
           <div className="flex gap-[4px] items-center bg-neutral-12 rounded-pill px-1 py-[6px] w-fit">
             <span className="text-[12px] font-roboto-flex font-regular text-neutral-70">
               Category
@@ -65,8 +65,8 @@ function Work({ title, category, time, text, icon, productImage }) {
           {text}
         </p>
 
-        <button className="flex items-center gap-[var(--gap-connected)] w-full">
-          <div className="flex p-1 border border-1 border-neutral-20 bg-neutral-12 rounded-pill">
+        <button className="flex items-center gap-(--gap-connected) w-full">
+          <div className="flex p-1 border border-neutral-20 bg-neutral-12 rounded-pill">
             <ArrowUpRight className="text-orange-80 size-[20px]" />
           </div>
           <span className="uppercase font-roboto-mono font-medium text-neutral-70 text-[16px]">
@@ -94,8 +94,8 @@ function Works() {
       ))}
 
       <Card>
-        <button className="flex items-center gap-[var(--gap-connected)]">
-          <div className="flex p-3 border border-1 border-neutral-15 bg-neutral-06 rounded-pill">
+        <button className="flex items-center gap-(--gap-connected)">
+          <div className="flex p-3 border  border-neutral-15 bg-neutral-06 rounded-pill">
             <ArrowDown className="text-orange-80 size-[20px]" />
           </div>
           <span className="uppercase font-roboto-mono font-medium text-neutral-70 text-[14px]">

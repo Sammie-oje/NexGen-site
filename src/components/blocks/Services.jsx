@@ -36,14 +36,14 @@ function Service({ title, bid, text, image }) {
   return (
     <div className="flex flex-col gap-5">
       <div className="uppercase flex items-center gap-3">
-        <span className="p-3 bg-neutral-12 border border-1 border-neutral-20 size-[52px] rounded-1">
+        <span className="p-3 bg-neutral-12 border border-neutral-20 size-[52px] rounded-1">
           {image}
         </span>
         <h3 className="text-[20px] font-roboto-flex font-medium text-orange-95">
           {title}
         </h3>
       </div>
-      <div className="flex flex-col gap-[var(--gap-connected)]">
+      <div className="flex flex-col gap-(--gap-connected)">
         <strong className="uppercase text-[18px] font-roboto-flex font-medium text-orange-95">
           Starts from{" "}
           {bid.toLocaleString("en-US", {
