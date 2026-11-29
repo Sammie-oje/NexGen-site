@@ -1,4 +1,4 @@
-import cn from "../../lib.js";
+import { cn } from "../../lib/cn.js";
 
 /*
 Variants like tone, gaps, padding, alignment should never be changed or overwritten using `className`. 

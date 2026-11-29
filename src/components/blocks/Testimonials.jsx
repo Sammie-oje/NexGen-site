@@ -1,6 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import Card from "../ui/Card.jsx";
-import CardContainer from "../ui/CardContainer.jsx";
+import CardGroup from "../ui/CardGroup.jsx";
 import WadeWarren from "../../assets/images/Wade-warren.png";
 import SarahThompson from "../../assets/images/Sarah-thompson.png";
 import LisaWilliams from "../../assets/images/Lisa-williams.png";
@@ -66,7 +66,7 @@ function Testimonial({ title, text, name, occupation, image }) {
 
 function Testimonials() {
   return (
-    <CardContainer styles="mt-12">
+    <CardGroup styles="mt-12">
       <Card>
         <h2 className="uppercase w-full font-roboto-flex text-orange-95 text-[28px] font-semibold">
           Testimonials
@@ -78,7 +78,7 @@ function Testimonials() {
           <Testimonial {...testimonial} />
         </Card>
       ))}
-    </CardContainer>
+    </CardGroup>
   );
 }
 

@@ -1,4 +1,4 @@
-import { cn } from "../../lib.js";
+import { cn } from "../../lib/cn.js";
 
 const TONES = {
   raised: "bg-raised border border-stroke text-action",

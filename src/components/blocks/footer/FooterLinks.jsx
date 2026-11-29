@@ -1,4 +1,4 @@
-import Card from "../ui/Card.jsx";
+import Card from "../../ui/Card.jsx";
 
 const FOOTER_LINKS = [
   {

@@ -13,6 +13,8 @@ function ActionLink({
   className,
   ...props
 }) {
+  const accent = tone === "accent";
+
   return (
     <Tag
       {...(Tag === "button" && { type: "button" })}

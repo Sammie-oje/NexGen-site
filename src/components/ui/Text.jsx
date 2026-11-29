@@ -1,4 +1,4 @@
-import { cn } from "../../lib.jsx";
+import { cn } from "../../lib/cn.js";
 
 /*VARIANTS — puts text into roles, manages element + colour + capslock + font-family etc*/
 
@@ -53,6 +53,7 @@ function Text({
   ...props
 }) {
   const v = VARIANTS[variant];
+  console.log(VARIANTS["body"]);
   const Tag = as ?? v.tag;
   const uppercase = caps ?? v.caps;
 
@@ -70,3 +71,5 @@ function Text({
     </Tag>
   );
 }
+
+export default Text;

@@ -1,5 +1,5 @@
 import { ArrowUpRight } from "lucide-react";
-import Card from "./Card.jsx";
+import Card from "../../ui/Card.jsx";
 
 function Newsletter() {
   return (

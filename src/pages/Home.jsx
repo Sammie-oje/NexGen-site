@@ -1,5 +1,5 @@
 import Hero from "../components/blocks/Hero.jsx";
-import Stats from "../components/blocks/Stats.jsx";
+/*import Stats from "../components/blocks/Stats.jsx";*/
 import Reasons from "../components/blocks/Reasons.jsx";
 import Services from "../components/blocks/Services.jsx";
 import Works from "../components/blocks/Works.jsx";
@@ -12,7 +12,7 @@ function Home(params) {
     <>
       <header>
         <Hero {...content.hero} />
-        <Stats {...content.stats} />
+        {/*  <Stats {...content.stats} />*/}
       </header>
       <Reasons {...content.reasons} />
       <Services {...content.services} />

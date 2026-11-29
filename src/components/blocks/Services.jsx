@@ -1,5 +1,5 @@
 import Card from "../ui/Card.jsx";
-import CardContainer from "../ui/CardContainer.jsx";
+import CardGroup from "../ui/CardGroup.jsx";
 import CrossPen from "../../assets/images/Ruler Cross Pen.svg?react";
 import SmartPhone from "../../assets/images/Smartphone 2.svg?react";
 import CodeCircle from "../../assets/images/Code Circle.svg?react";
@@ -65,7 +65,7 @@ function Service({ title, bid, text, image }) {
 
 function Services() {
   return (
-    <CardContainer styles="mt-12">
+    <CardGroup styles="mt-12">
       <Card>
         <h2 className="uppercase font-roboto-flex text-orange-95 text-[28px] text-left font-semibold w-full">
           Our services
@@ -77,7 +77,7 @@ function Services() {
           <Service {...service} />
         </Card>
       ))}
-    </CardContainer>
+    </CardGroup>
   );
 }
 

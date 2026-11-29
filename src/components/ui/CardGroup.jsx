@@ -1,4 +1,4 @@
-import cn from "../../lib/cn.js";
+import { cn } from "../../lib/cn.js";
 
 const COLUMNS = {
   1: "grid-cols-1",

@@ -1,10 +1,10 @@
-import CTASection from "../ui/CTASection.jsx";
-import Ticker from "../ui/Ticker.jsx";
-import Socials from "../ui/Socials.jsx";
-import FooterLinks from "../ui/FooterLinks.jsx";
-import Newsletter from "../ui/Newsletter.jsx";
-import TermsAndPolicies from "../ui/TermsAndPolicies.jsx";
-import Card from "../ui/Card.jsx";
+import CTASection from "../CTASection.jsx";
+import Ticker from "../../ui/Ticker.jsx";
+import Card from "../../ui/Card.jsx";
+import Socials from "./Socials.jsx";
+import FooterLinks from "./FooterLinks.jsx";
+import Newsletter from "./Newsletter.jsx";
+import TermsAndPolicies from "./TermsAndPolicies.jsx";
 
 const TICKER_TEXTS = [
   "Follow us on social media",
@@ -28,4 +28,3 @@ function Footer() {
 }
 
 export default Footer;
-

@@ -4,7 +4,7 @@ import MagicStick from "../../assets/images/Magic Stick 2.svg?react";
 import ZenithFitnessImg from "../../assets/images/Image (7).png";
 import AauraImg from "../../assets/images/Image (8).png";
 import Card from "../ui/Card.jsx";
-import CardContainer from "../ui/CardContainer.jsx";
+import CardGroup from "../ui/CardGroup.jsx";
 
 const WORKS = [
   {
@@ -80,7 +80,7 @@ function Work({ title, category, time, text, icon, productImage }) {
 
 function Works() {
   return (
-    <CardContainer styles="mt-12">
+    <CardGroup styles="mt-12">
       <Card>
         <h2 className="uppercase font-roboto-flex text-orange-95 text-[28px] text-left font-semibold w-full">
           Our works
@@ -88,9 +88,9 @@ function Works() {
       </Card>
 
       {WORKS.map((work) => (
-        <CardContainer key={work.title}>
+        <CardGroup key={work.title}>
           <Work {...work} />
-        </CardContainer>
+        </CardGroup>
       ))}
 
       <Card>
@@ -103,7 +103,7 @@ function Works() {
           </span>
         </button>
       </Card>
-    </CardContainer>
+    </CardGroup>
   );
 }
 

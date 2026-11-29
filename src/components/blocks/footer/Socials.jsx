@@ -1,8 +1,8 @@
-import Card from "./Card.jsx";
-import Instagram from "../../assets/images/instagram.svg?react";
-import Twitter from "../../assets/images/twitter.svg?react";
-import Dribble from "../../assets/images/dribble.svg?react";
-import Behance from "../../assets/images/behance.svg?react";
+import Card from "../../ui/Card.jsx";
+import Instagram from "../../../assets/images/instagram.svg?react";
+import Twitter from "../../../assets/images/twitter.svg?react";
+import Dribble from "../../../assets/images/dribble.svg?react";
+import Behance from "../../../assets/images/behance.svg?react";
 
 const SOCIAL_ICONS = {
   instagram: <Instagram />,

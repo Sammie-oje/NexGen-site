@@ -1,6 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
 import Card from "../ui/Card.jsx";
-import CardContainer from "../ui/CardContainer.jsx";
+import CardGroup from "../ui/CardGroup.jsx";
 
 const REASONS = [
   {
@@ -44,7 +44,7 @@ function Reason({ title, text }) {
 
 function Reasons() {
   return (
-    <CardContainer styles="mt-12">
+    <CardGroup styles="mt-12">
       <Card>
         <h2 className="uppercase font-roboto-flex text-orange-95 text-[28px] font-semibold">
           Reasons to choose NexGen for your digital journey
@@ -55,7 +55,7 @@ function Reasons() {
           <Reason title={reason.title} text={reason.text} />
         </Card>
       ))}
-    </CardContainer>
+    </CardGroup>
   );
 }
 
