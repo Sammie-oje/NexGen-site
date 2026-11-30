@@ -16,7 +16,7 @@ function CardGroup({
     <Tag
       className={cn(
         "border-2 border-frame grid p-gutter gap-gutter rounded-container",
-        COLUMNS[column],
+        COLUMNS[columns],
         className,
       )}
       {...props}

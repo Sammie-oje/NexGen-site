@@ -1,4 +1,4 @@
-import Card from "../ui/Card.jsx";
+/*import Card from "../ui/Card.jsx";
 import CardGroup from "../ui/CardGroup.jsx";
 import CrossPen from "../../assets/images/Ruler Cross Pen.svg?react";
 import SmartPhone from "../../assets/images/Smartphone 2.svg?react";
@@ -82,3 +82,4 @@ function Services() {
 }
 
 export default Services;
+*/

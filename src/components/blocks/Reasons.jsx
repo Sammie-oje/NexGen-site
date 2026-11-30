@@ -1,4 +1,4 @@
-import { ArrowUpRight } from "lucide-react";
+/*import { ArrowUpRight } from "lucide-react";
 import Card from "../ui/Card.jsx";
 import CardGroup from "../ui/CardGroup.jsx";
 
@@ -60,3 +60,4 @@ function Reasons() {
 }
 
 export default Reasons;
+*/

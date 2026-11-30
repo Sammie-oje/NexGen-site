@@ -26,7 +26,7 @@ export const stats = {
     { label: "Clients", value: "200+" },
     { label: "Projects", value: "280+" },
     { label: "Happy Clients", value: "100%" },
-    { label: "Follow+ers", value: "420k" },
+    { label: "Followers", value: "420k" },
   ],
   featured: { label: "Years of Experience", value: "10+" },
   action: { label: "Know more", icon: ArrowUpRight },

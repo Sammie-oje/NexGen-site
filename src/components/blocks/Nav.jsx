@@ -4,12 +4,8 @@ import Logo from "../../assets/images/logo.svg?react";
 function NavBar() {
   return (
     <nav
-      style={{
-        backgroundColor: "var(--element-background)",
-        borderRadius: "var(--radius-button)",
-      }}
-      className="flex justify-between items-center p-3 mb-5"
-      aria-label="Header navigation"
+      className="flex justify-between items-center p-3 mb-5 bg-surface rounded-control"
+      aria-label="Main navigation"
     >
       <Logo />
       <Menu />

@@ -1,4 +1,4 @@
-import { ArrowRight } from "lucide-react";
+/*import { ArrowRight } from "lucide-react";
 import Card from "../ui/Card.jsx";
 import CardGroup from "../ui/CardGroup.jsx";
 import WadeWarren from "../../assets/images/Wade-warren.png";
@@ -83,3 +83,4 @@ function Testimonials() {
 }
 
 export default Testimonials;
+*/

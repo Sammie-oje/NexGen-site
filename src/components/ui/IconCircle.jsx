@@ -8,7 +8,7 @@ const TONES = {
 
 const SIZES = {
   sm: "size-10",
-  md: "size-13",
+  lg: "size-13",
 };
 
 function IconCircle({

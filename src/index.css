@@ -228,3 +228,10 @@
   font-weight: var(--weight-bold);
   line-height: var(--type-leading-heading);
 }
+
+/* BASE */
+@layer base {
+  body {
+    @apply bg-page text-body;
+  }
+}

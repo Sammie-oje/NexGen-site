@@ -1,4 +1,4 @@
-import { ArrowUpRight } from "lucide-react";
+/*import { ArrowUpRight } from "lucide-react";
 import CardGroup from "../ui/CardGroup.jsx";
 import Card from "../ui/Card.jsx";
 import Hero from "./Hero.jsx";
@@ -53,4 +53,4 @@ function Header() {
     </header>
   );
 }
-export default Header;
+export default Header;*/

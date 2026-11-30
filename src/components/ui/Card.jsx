@@ -45,6 +45,7 @@ function Card({
         ALIGN[align],
         TONES[tone],
         GAP[gap],
+        className,
       )}
       {...props}
     >

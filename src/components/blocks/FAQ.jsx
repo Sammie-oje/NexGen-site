@@ -1,6 +1,6 @@
-import Card from "../ui/Card.jsx";
+/*import Card from "../ui/Card.jsx";
 import Accordion from "../ui/Accordion.jsx";
-/*import LabelledInput from "../ui/LabelledInput.jsx";*/
+import LabelledInput from "../ui/LabelledInput.jsx";
 
 const FAQS = [
   {
@@ -52,7 +52,7 @@ function AskYourQuestion() {
 
         <form className="flex flex-col gap-[14px] ">
           {INPUT_NAMES.map((name) => ({
-            /*<LabelledInput {...name} />*/
+            <LabelledInput {...name} />
           }))}
         </form>
 
@@ -85,5 +85,4 @@ function FAQs() {
   );
 }
 
-export default FAQs;
-FAQs;
+export default FAQs;*/

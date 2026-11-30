@@ -53,7 +53,6 @@ function Text({
   ...props
 }) {
   const v = VARIANTS[variant];
-  console.log(VARIANTS["body"]);
   const Tag = as ?? v.tag;
   const uppercase = caps ?? v.caps;
 

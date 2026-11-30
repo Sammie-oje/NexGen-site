@@ -1,4 +1,4 @@
-import { ArrowUpRight } from "lucide-react";
+/*import { ArrowUpRight } from "lucide-react";
 
 function CTASection() {
   return (
@@ -24,3 +24,4 @@ function CTASection() {
 }
 
 export default CTASection;
+*/

@@ -17,7 +17,7 @@ function Hero({ title, text, action, ticker }) {
       <Ticker
         tone="inset"
         texts={ticker}
-        styles="absolute inset-x-card bottom-4"
+        className="absolute inset-x-card bottom-4"
       />
     </Card>
   );
