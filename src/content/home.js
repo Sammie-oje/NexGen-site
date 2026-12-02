@@ -9,6 +9,9 @@ import MagicStick from "../assets/images/Magic Stick 2.svg?react";
 
 import ZenithFitnessImg from "../assets/images/Image (7).png";
 import AauraImg from "../assets/images/Image (8).png";
+import WadeWarren from "../assets/images/Wade-warren.png";
+import SarahThompson from "../assets/images/Sarah-thompson.png";
+import LisaWilliams from "../assets/images/Lisa-williams.png";
 
 export const hero = {
   title: "Digital Solutions that drive success",
@@ -104,6 +107,33 @@ export const works = {
       category: "Mobile app development",
       time: 6,
       text: "An all-in-one health and wellness app that offers personalized fitness plans, nutrition guidance ",
+    },
+  ],
+};
+
+export const testimonials = {
+  title: "Testimonials",
+  items: [
+    {
+      title: "NexGen turned our business around!",
+      text: "Their digital marketing strategies helped us reach new customers and increase our revenue by 30% within just a few months. Highly recommended!",
+      name: "Sarah Thompson",
+      occupation: "CEO of BlueBoom",
+      image: SarahThompson,
+    },
+    {
+      title: "NexGen turned our business around!",
+      text: "Their digital marketing strategies helped us reach new customers and increase our revenue by 30% within just a few months. Highly recommended!",
+      name: "Wade Warren",
+      occupation: "Art Director",
+      image: WadeWarren,
+    },
+    {
+      title: "Working with NexGen was a pleasure.",
+      text: "Their web design team created a stunning website that perfectly captured our brand's essence. The feedback from our customers has been overwhelmingly positive",
+      name: "Lisa Williams",
+      occupation: "CEO of HealthTech",
+      image: LisaWilliams,
     },
   ],
 };
