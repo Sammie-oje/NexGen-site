@@ -1,4 +1,4 @@
-import { ArrowRight, ArrowUpRight, ArrowDown } from "lucide-react";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 
 import CrossPen from "../assets/images/Ruler Cross Pen.svg?react";
 import SmartPhone from "../assets/images/Smartphone 2.svg?react";
