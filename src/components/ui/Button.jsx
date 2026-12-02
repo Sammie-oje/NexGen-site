@@ -1,4 +1,4 @@
-import {cn} from "../../lib/cn.js";
+import { cn } from "../../lib/cn.js";
 
 const VARIANTS = {
   accent: "bg-accent text-on-accent",
@@ -14,17 +14,19 @@ function Button({
   className,
   ...props
 }) {
-  <Tag
-    className={cn(
-      "uppercase flex items-center justify-center gap-tight rounded-control px-5 py-3.5",
-      VARIANTS[variant],
-      className,
-    )}
-    {...props}
-  >
-    {children}
-    {Icon && <Icon aria-hidden className="size-5 text-action" />}
-  </Tag>;
+  return (
+    <Tag
+      className={cn(
+        "uppercase flex items-center justify-center gap-tight rounded-control type-button px-5 py-3.5",
+        VARIANTS[variant],
+        className,
+      )}
+      {...props}
+    >
+      {children}
+      {Icon && <Icon aria-hidden className="size-5 text-action" />}
+    </Tag>
+  );
 }
 
 export default Button;

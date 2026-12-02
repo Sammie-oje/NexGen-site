@@ -4,9 +4,9 @@ import { Outlet } from "react-router-dom";
 
 function RootLayout() {
   return (
-    <div>
+    <div className="flex flex-col gap-stack px-page pt-10 pb-5">
       <NavBar />
-      <main>
+      <main className="flex flex-col gap-section">
         <Outlet />
       </main>
       {/*<Footer />*/}
