@@ -1,13 +1,22 @@
 import Card from "../../ui/Card.jsx";
+import Text from "../../ui/Text.jsx";
+import Divider from "../../ui/Divider.jsx";
 
-function Legal() {
+function Legal({ copywright, links }) {
   return (
-    <Card styles="gap-y-5 text-[14px] font-roboto-mono font-regular text-neutral-70">
-      <p>© 2024 NexGen. All rights reserved.</p>
-      <div className="flex flex-col gap-5 w-full text-center">
-        <span>Terms & Conditions</span>
-        <hr className="border border-neutral-15" />
-        <span>Privacy Policy</span>
+    <Card align="center" gap="stack">
+      <Text variant="eyebrow" tone="body" caps={false}>
+        {copywright}
+      </Text>
+      <div className="flex flex-col gap-stack w-full text-center">
+        {links.map((label, i) => (
+          <div key={label} className="contents">
+            {i > 0 && <Divider />}
+            <Text as="span" variant="eyebrow" tone="body" caps={false}>
+              {label}
+            </Text>
+          </div>
+        ))}
       </div>
     </Card>
   );

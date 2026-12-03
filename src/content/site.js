@@ -4,9 +4,9 @@ import Instagram from "../assets/images/instagram.svg?react";
 import Twitter from "../assets/images/twitter.svg?react";
 import Dribble from "../assets/images/dribble.svg?react";
 import Behance from "../assets/images/behance.svg?react";
-import WadeWarren from "../../assets/images/Wade-warren.png";
-import SarahThompson from "../../assets/images/Sarah-thompson.png";
-import LisaWilliams from "../../assets/images/Lisa-williams.png";
+import WadeWarren from "../assets/images/Wade-warren.png";
+import SarahThompson from "../assets/images/Sarah-thompson.png";
+import LisaWilliams from "../assets/images/Lisa-williams.png";
 
 export const testimonials = {
   title: "Testimonials",
@@ -86,7 +86,7 @@ export const footer = {
     text: "Take the first step towards digital success with NexGen by your side. Our team of experts is eager to craft tailored solutions that drive growth for your business.",
     action: { label: "Get in touch", icon: ArrowUpRight },
   },
-  ticker: Array.fill(5).fill("Follow us on social media"),
+  ticker: Array(5).fill("Follow us on social media"),
   socials: [
     { name: "Instagram", icon: Instagram, href: "#" },
     { name: "Twitter", icon: Twitter, href: "#" },

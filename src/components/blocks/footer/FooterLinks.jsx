@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import Text from "../../ui/Text.jsx";
 import Card from "../../ui/Card.jsx";
-import { Badge } from "../../ui/Tag.jsx";
+import { Badge } from "../../ui/Badge.jsx";
 
 function LinkColumn({ header, links }) {
   return (
