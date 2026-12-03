@@ -1,5 +1,5 @@
-import { ArrowUpRight } from "lucide-react";
-import CardContainer from "../ui/CardContainer.jsx";
+/*import { ArrowUpRight } from "lucide-react";
+import CardGroup from "../ui/CardGroup.jsx";
 import Card from "../ui/Card.jsx";
 import Hero from "./Hero.jsx";
 
@@ -28,7 +28,7 @@ function Header() {
     <header className="flex flex-col gap-4 ">
       <Hero />
 
-      <CardContainer column={2}>
+      <CardGroup column={2}>
         {STATS.map((stat) => (
           <Card type={"small"} key={stat.label}>
             <Stat label={stat.label} value={stat.value} />
@@ -49,8 +49,8 @@ function Header() {
             </span>
           </button>
         </Card>
-      </CardContainer>
+      </CardGroup>
     </header>
   );
 }
-export default Header;
+export default Header;*/
