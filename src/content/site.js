@@ -87,12 +87,12 @@ export const footer = {
     action: { label: "Get in touch", icon: ArrowUpRight },
   },
   ticker: Array.fill(5).fill("Follow us on social media"),
-  socials: {
-    instagram: Instagram,
-    twitter: Twitter,
-    dribble: Dribble,
-    behance: Behance,
-  },
+  socials: [
+    { name: "Instagram", icon: Instagram, href: "#" },
+    { name: "Twitter", icon: Twitter, href: "#" },
+    { name: "Dribble", icon: Dribble, href: "#" },
+    { name: "Behance", icon: Behance, href: "#" },
+  ],
   links: [
     {
       header: "Home",
