@@ -11,7 +11,7 @@ const SOCIAL_ICONS = {
   behance: <Behance />,
 };
 
-function Socials() {
+function SocialLinks() {
   return (
     <div className="flex gap-1">
       {Object.entries(SOCIAL_ICONS).map(([name, icon]) => (
@@ -23,4 +23,4 @@ function Socials() {
   );
 }
 
-export default Socials;
+export default SocialLinks;

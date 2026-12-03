@@ -1,6 +1,6 @@
 import Card from "../../ui/Card.jsx";
 
-function TermsAndPolicies() {
+function Legal() {
   return (
     <Card styles="gap-y-5 text-[14px] font-roboto-mono font-regular text-neutral-70">
       <p>© 2024 NexGen. All rights reserved.</p>
@@ -13,4 +13,4 @@ function TermsAndPolicies() {
   );
 }
 
-export default TermsAndPolicies;
+export default Legal;

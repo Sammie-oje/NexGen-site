@@ -1,6 +1,6 @@
-/*import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
-function CTASection() {
+function CTA() {
   return (
     <section className="bg-orange-60 rounded-[14px] flex flex-col gap-[16px] p-8">
       <div className="flex flex-col gap-[2px]">
@@ -23,5 +23,4 @@ function CTASection() {
   );
 }
 
-export default CTASection;
-*/
+export default CTA
